@@ -1,0 +1,10 @@
+# Credenciales
+.env
+
+# Compilados
+__pycache__/
+*.pyc
+
+# Entornos
+venv/
+.venv/
