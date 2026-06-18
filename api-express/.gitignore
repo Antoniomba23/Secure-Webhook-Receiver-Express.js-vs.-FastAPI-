@@ -1,0 +1,8 @@
+# Credenciales
+.env
+
+# Dependencias
+node_modules/
+
+# Logs
+*.log
