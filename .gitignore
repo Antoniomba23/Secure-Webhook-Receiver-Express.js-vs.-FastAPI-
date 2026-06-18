@@ -1,0 +1,15 @@
+# Ignorar credenciales locales en cualquier nivel
+**/ .env
+.env
+
+# Ignorar modulos de Node
+**/node_modules/
+node_modules/
+
+# Ignorar entornos virtuales y temporales de Python
+**/venv/
+**/.venv/
+**/__pycache__/
+**/*.pyc
+.venv/
+__pycache__/
